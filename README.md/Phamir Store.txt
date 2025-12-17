@@ -1,0 +1,27 @@
+# Phamir Store – Sales Data Analysis
+
+This project focuses on analyzing sales performance data using Excel dashboards.
+
+## Project Overview
+The dashboard provides a clear view of:
+- Total Sales, Quantity, and Average Price KPIs
+- Regional sales performance
+- Monthly sales trends
+- Top-performing products
+
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Slicers & Timeline
+- Data cleaning and transformation
+
+## Key Insights
+- Sales performance varies significantly across regions
+- A small number of products generate the majority of revenue
+- Seasonal trends are clearly visible in monthly analysis
+
+## Dashboard Preview
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+## Author
+Elgün Rüstəmov
